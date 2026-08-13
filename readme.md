@@ -1,4 +1,4 @@
-# 📊 Analisis Forex XAUUSD - Juli 2026
+# Analisis Forex XAUUSD - Juli 2026
 
 > **Post-Mortem Analysis**: Identifikasi harga tertinggi, volatilitas, dan struktur pasar XAU/USD selama periode Juli 2026 menggunakan Python.
 
