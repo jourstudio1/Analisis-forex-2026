@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Data Source](https://img.shields.io/badge/Data-Yahoo_Finance-orange.svg)](https://finance.yahoo.com/)
 
-## 🎯 Deskripsi Proyek
+## Deskripsi Proyek
 
 Proyek ini merupakan alat analisis retrospektif untuk menjawab pertanyaan kunci: **"Kapan harga emas (XAU/USD) mencapai titik tertinggi di bulan Juli 2026?"**
 
@@ -16,7 +16,7 @@ Selain menjawab pertanyaan utama, notebook ini juga menyediakan:
 - Validasi integritas data historis
 - Output terformat yang siap untuk laporan/jurnal trading
 
-## ⚡ Quick Start
+## Quick Start
 
 ### Prasyarat
 - Python 3.9+
